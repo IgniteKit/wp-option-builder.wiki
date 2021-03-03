@@ -1,4 +1,4 @@
-The following is a list of all the Option types and the accepted arguments
+The following is a array with all the option types that the plugin supports. You can use this as a template to create new options in your plugin/theme.
 
 ```php
 array(
