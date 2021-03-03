@@ -1,5 +1,7 @@
 Option pages can be easily created using the `IgniteKit\WP\OptionBuilder\Framework` class. The library supports multiple option pages as well.
 
+The class instance needs to be before all other hooks. Meaning that you shouldn't instance it and register the options in `init`, `plugins_loaded` or other actions.
+
 ```php
 
 use IgniteKit\WP\OptionBuilder\Framework;
@@ -87,5 +89,5 @@ $settings = array(
 );
 
 $framework = new Framework();
-$framework->register_settings( array( $settings ) ); // Note: $settings one group option pages, you can add multiple groups of pages.
+$framework->register_settings( array( $settings ) );
 ```
